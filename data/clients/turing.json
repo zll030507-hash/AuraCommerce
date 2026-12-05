@@ -1,0 +1,64 @@
+{
+  "id": "turing",
+  "company": "图灵智算 TuringCompute",
+  "domain": "turingcompute.ai",
+  "industry": "AI 推理云 / GPU 算力",
+  "hq": "北京",
+  "one_liner": "面向大模型推理场景的弹性 GPU 算力平台，按秒计费，支持多区域调度。",
+  "signals": [
+    {
+      "code": "english_site_live",
+      "dimension": "overseas_maturity",
+      "label": "已有可用的英文官网",
+      "evidence": "turingcompute.ai/en 完整可用，含定价页与文档站",
+      "mode": "floor",
+      "target": 85
+    },
+    {
+      "code": "overseas_customers_exist",
+      "dimension": "overseas_maturity",
+      "label": "已有海外付费客户",
+      "evidence": "案例页列出 3 家东南亚与 1 家德国客户",
+      "mode": "floor",
+      "target": 80
+    },
+    {
+      "code": "enterprise_cases",
+      "dimension": "product_maturity",
+      "label": "有可举证的企业级案例",
+      "evidence": "官网发布 4 份客户案例 PDF，含明确的降本数据",
+      "mode": "floor",
+      "target": 80
+    },
+    {
+      "code": "low_overseas_brand_awareness",
+      "dimension": "marketing_gap",
+      "label": "海外几乎没有品牌认知",
+      "evidence": "Google 搜索品牌名首页无第三方媒体提及；G2 无收录",
+      "mode": "floor",
+      "target": 78
+    },
+    {
+      "code": "has_inhouse_marketing_team",
+      "dimension": "marketing_gap",
+      "label": "已有内部市场团队，缺口收窄",
+      "evidence": "官网新闻稿提及 5 人市场团队，负责国内投放",
+      "mode": "cap",
+      "target": 70
+    },
+    {
+      "code": "series_c_closed",
+      "dimension": "buying_power",
+      "label": "已完成 C 轮融资",
+      "evidence": "2026-06 官方公告完成 C 轮 3000 万美元",
+      "mode": "floor",
+      "target": 90
+    }
+  ],
+  "pains": [
+    "海外有客户但完全没有品牌认知，销售只能靠 cold call 逐个敲门",
+    "英文内容只有产品文档，缺面向业务决策者的解决方案页",
+    "试投过一轮 Google Ads，CPL 是国内的 3 倍，被迫叫停"
+  ],
+  "campaign_raw": null
+}

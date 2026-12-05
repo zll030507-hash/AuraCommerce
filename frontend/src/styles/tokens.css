@@ -1,0 +1,83 @@
+:root {
+  /* 底色：深蓝三层，比上一版明显提亮 */
+  --bg-deep: #0d1424;
+  --bg: #161f36;
+  --bg-grid: rgba(255, 255, 255, 0.02);
+
+  /* 卡片：玻璃拟态，透出背后的极光 */
+  --surface: rgba(30, 41, 66, 0.72);
+  --surface-solid: #1e2942;
+  --surface-2: rgba(44, 58, 92, 0.82);
+  --surface-3: #2e3c60;
+
+  /* 边框 */
+  --border: rgba(255, 255, 255, 0.11);
+  --border-strong: rgba(255, 255, 255, 0.2);
+
+  /* 文本 */
+  --text: #edf2fb;
+  --text-muted: #a9b6cf;
+  --text-dim: #6b7a99;
+
+  /* 主强调：暖橙 */
+  --accent: #ff7a45;
+  --accent-bright: #ff9a6b;
+  --accent-soft: rgba(255, 122, 69, 0.16);
+  --accent-line: rgba(255, 122, 69, 0.42);
+
+  /* 辅助光谱：青 / 紫 / 蓝 / 粉 */
+  --cyan: #22d3ee;
+  --cyan-soft: rgba(34, 211, 238, 0.15);
+  --cyan-line: rgba(34, 211, 238, 0.4);
+
+  --violet: #a78bfa;
+  --violet-soft: rgba(167, 139, 250, 0.15);
+  --violet-line: rgba(167, 139, 250, 0.4);
+
+  --blue: #60a5fa;
+  --blue-soft: rgba(96, 165, 250, 0.15);
+  --blue-line: rgba(96, 165, 250, 0.4);
+
+  --pink: #f472b6;
+
+  /* 状态 */
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.15);
+  --success-line: rgba(52, 211, 153, 0.4);
+  --info: #38bdf8;
+  --info-soft: rgba(56, 189, 248, 0.15);
+  --warn: #fbbf24;
+  --warn-soft: rgba(251, 191, 36, 0.15);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+
+  /* 光 */
+  --glow-accent: 0 0 24px rgba(255, 122, 69, 0.38);
+  --glow-cyan: 0 0 24px rgba(34, 211, 238, 0.34);
+  --glow-violet: 0 0 24px rgba(167, 139, 250, 0.34);
+  --glow-success: 0 0 20px rgba(52, 211, 153, 0.32);
+
+  /* 字体 */
+  --font-sans: 'IBM Plex Sans', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei',
+    system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', Consolas, monospace;
+
+  /* 尺寸 */
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-lg: 14px;
+  --gutter: 16px;
+  --rail-left: 320px;
+  --rail-right: 400px;
+  --topbar-h: 56px;
+
+  /* 阴影 */
+  --shadow-card:
+    0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 10px 30px rgba(3, 7, 18, 0.32);
+  --shadow-pop: 0 18px 44px rgba(3, 7, 18, 0.55);
+
+  /* 动效 */
+  --ease: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-fast: 140ms;
+  --dur: 240ms;
+}

@@ -1,0 +1,63 @@
+{
+  "id": "nevamind",
+  "company": "NovaMind AI",
+  "domain": "nevamind.ai",
+  "industry": "AI 客服 / 对话式 AI",
+  "hq": "杭州",
+  "one_liner": "面向电商品牌的 AI 客服 Agent，支持多轮对话、工单自动流转与多语言应答。",
+  "signals": [
+    {
+      "code": "no_english_site",
+      "dimension": "marketing_gap",
+      "label": "官网没有英文版",
+      "evidence": "nevamind.ai 首页仅中文，无 /en 路径，HTML lang 为 zh-CN",
+      "mode": "floor",
+      "target": 88
+    },
+    {
+      "code": "no_overseas_social",
+      "dimension": "marketing_gap",
+      "label": "海外社媒几乎没有运营",
+      "evidence": "LinkedIn 公司页 12 个关注者，最后一条更新停在 2025-04",
+      "mode": "floor",
+      "target": 90
+    },
+    {
+      "code": "hiring_overseas_bd",
+      "dimension": "overseas_maturity",
+      "label": "正在招海外市场负责人",
+      "evidence": "招聘平台在招「海外市场负责人」，JD 写明负责北美区域",
+      "mode": "floor",
+      "target": 65
+    },
+    {
+      "code": "paying_customers",
+      "dimension": "product_maturity",
+      "label": "已有可举证的付费客户",
+      "evidence": "官网客户案例页列出 6 个电商品牌 logo",
+      "mode": "floor",
+      "target": 72
+    },
+    {
+      "code": "series_a_2025",
+      "dimension": "buying_power",
+      "label": "近期完成 A 轮融资",
+      "evidence": "2026-09 行业媒体报道完成 A 轮 500 万美元",
+      "mode": "floor",
+      "target": 80
+    }
+  ],
+  "pains": [
+    "海外获客完全依赖国内渠道转介绍，没有主动获客能力",
+    "英文内容几乎为零，海外客户在 Google 上搜不到",
+    "不清楚北美 AI 客服市场的价值锚点与定价区间"
+  ],
+  "campaign_raw": {
+    "impressions": 48000,
+    "clicks": 1150,
+    "leads": 34,
+    "spend": 3000,
+    "revenue": 9000,
+    "customers": 2
+  }
+}

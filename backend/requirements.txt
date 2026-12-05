@@ -1,0 +1,14 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
+openai>=1.40
+python-dotenv>=1.0
+pytest>=8.0
+httpx>=0.27
+
+# 必须封顶在 1.46 以下。
+# FastAPI 0.165.1 在 telemetry/_asgi.py 里以位置参数调用 opentelemetry._logs.get_logger()，
+# 而 opentelemetry-api 1.46.0 把 version / logger_provider 改成了 keyword-only，
+# 结果每个请求都抛 TypeError: get_logger() takes 1 positional argument but 3 were given。
+# FastAPI 的依赖声明只写了 >=1.44.0 没有上限，所以这里必须显式约束。
+opentelemetry-api>=1.44,<1.46

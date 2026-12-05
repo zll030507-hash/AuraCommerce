@@ -1,0 +1,64 @@
+{
+  "id": "lingualtech",
+  "company": "智语科技 LinguaTech",
+  "domain": "lingualtech.cn",
+  "industry": "AI 翻译 / 多语种内容生成",
+  "hq": "深圳",
+  "one_liner": "面向跨境电商品类的 AI 多语种文案与本地化引擎，支持 28 种语言。",
+  "signals": [
+    {
+      "code": "english_site_poor",
+      "dimension": "overseas_maturity",
+      "label": "英文站存在但质量差",
+      "evidence": "英文页为机器直译，多处语法错误，无定价页",
+      "mode": "floor",
+      "target": 60
+    },
+    {
+      "code": "api_first_product",
+      "dimension": "product_maturity",
+      "label": "API 形态产品已上线",
+      "evidence": "开发者文档完整，含 12 个语言 SDK",
+      "mode": "floor",
+      "target": 60
+    },
+    {
+      "code": "zero_content_marketing",
+      "dimension": "marketing_gap",
+      "label": "完全没有内容营销",
+      "evidence": "博客栏最后更新 2024-11，无 SEO 结构，无案例页",
+      "mode": "floor",
+      "target": 82
+    },
+    {
+      "code": "no_overseas_any_asset",
+      "dimension": "marketing_gap",
+      "label": "海外营销资产为零",
+      "evidence": "无 LinkedIn 页面、无 G2 收录、无英文白皮书",
+      "mode": "floor",
+      "target": 80
+    },
+    {
+      "code": "series_b_closed",
+      "dimension": "buying_power",
+      "label": "已完成 B 轮融资",
+      "evidence": "2026-03 完成 B 轮 1200 万美元",
+      "mode": "floor",
+      "target": 70
+    },
+    {
+      "code": "small_team_budget",
+      "dimension": "buying_power",
+      "label": "团队规模小，采购预算受限",
+      "evidence": "全公司 15 人，无海外岗位，采购需创始人决策",
+      "mode": "cap",
+      "target": 60
+    }
+  ],
+  "pains": [
+    "英文站是机器翻译的，海外用户进来第一屏就走了",
+    "完全没有内容营销，SEO 几乎零流量",
+    "不知道怎么向北美用户解释自己的技术优势"
+  ],
+  "campaign_raw": null
+}

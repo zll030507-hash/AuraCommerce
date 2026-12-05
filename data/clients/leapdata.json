@@ -1,0 +1,48 @@
+{
+  "id": "leapdata",
+  "company": "跃迁数据 LeapData",
+  "domain": "leapdata.cn",
+  "industry": "数据中台 / 政企数字化",
+  "hq": "南京",
+  "one_liner": "为国内政企客户提供定制化数据中台与智能报表解决方案。",
+  "signals": [
+    {
+      "code": "domestic_enterprise_only",
+      "dimension": "overseas_maturity",
+      "label": "客户全部在国内政企体系",
+      "evidence": "案例页 9 个客户均为政府或国企单位",
+      "mode": "cap",
+      "target": 15
+    },
+    {
+      "code": "custom_project_model",
+      "dimension": "product_maturity",
+      "label": "成熟但为项目制定制模式",
+      "evidence": "成立 8 年，交付 60+ 项目，无标准化产品",
+      "mode": "floor",
+      "target": 65
+    },
+    {
+      "code": "no_overseas_intent",
+      "dimension": "marketing_gap",
+      "label": "明确不做海外市场",
+      "evidence": "官网版权与备案信息均为国内主体，无国际化表述",
+      "mode": "cap",
+      "target": 25
+    },
+    {
+      "code": "budget_committed_domestic",
+      "dimension": "buying_power",
+      "label": "预算全部投入国内业务",
+      "evidence": "2026 年市场预算已按国内行业峰会与渠道分配完毕",
+      "mode": "cap",
+      "target": 35
+    }
+  ],
+  "pains": [
+    "业务以国内政企项目为主，暂无出海规划",
+    "定制交付模式难以标准化输出到海外",
+    "合规与数据出境限制使其海外拓展成本极高"
+  ],
+  "campaign_raw": null
+}

@@ -1,0 +1,85 @@
+{
+  "note": "出海营销服务能力库。方案撰写环节用它把客户痛点匹配到具体服务模块，单价由 domain/pricing.py 计算总价，模型不参与报价。pain_keywords 用于痛点文本的模糊匹配。",
+  "modules": [
+    {
+      "key": "en_landing",
+      "name": "英文落地页",
+      "scope": "基于客户现有产品信息，重写一版面向海外决策者的英文落地页，含首屏价值主张、3 个能力证明段落与 1 个 CTA。",
+      "duration_weeks": 2,
+      "unit_price": 1200,
+      "qty_basis": "页",
+      "pain_keywords": ["英文", "落地页", "官网", "首页", "翻译", "搜不到"],
+      "deliverables": ["英文落地页文案（Markdown）", "首屏 A/B 两版标题", "移动端排版建议"]
+    },
+    {
+      "key": "seo_content",
+      "name": "SEO 内容基建",
+      "scope": "围绕 5 个核心关键词建立内容矩阵，产出 4 篇可被搜索引擎收录的长文，并完成基础技术 SEO 体检。",
+      "duration_weeks": 4,
+      "unit_price": 2400,
+      "qty_basis": "组",
+      "pain_keywords": ["SEO", "内容", "流量", "搜不到", "博客", "内容营销"],
+      "deliverables": ["关键词地图", "4 篇英文长文", "技术 SEO 体检报告"]
+    },
+    {
+      "key": "g2_listing",
+      "name": "G2 与目录站收录",
+      "scope": "完成 G2、Capterra、Product Hunt 三个目录站的收录与资料完善，并设计首批评测邀请机制。",
+      "duration_weeks": 2,
+      "unit_price": 900,
+      "qty_basis": "次",
+      "pain_keywords": ["G2", "品牌认知", "收录", "曝光", "评测"],
+      "deliverables": ["三个目录站的完整 profile 文案", "评测邀请邮件模板", "首月评测进度表"]
+    },
+    {
+      "key": "linkedin_abm",
+      "name": "LinkedIn ABM 触达",
+      "scope": "圈定 200 家目标企业，按决策角色设计三套触达话术，建立 4 周跟进节奏并输出回复率报告。",
+      "duration_weeks": 3,
+      "unit_price": 1800,
+      "qty_basis": "期",
+      "pain_keywords": ["获客", "触达", "cold call", "销售", "线索", "主动获客"],
+      "deliverables": ["200 家目标企业名单", "三套角色话术", "4 周跟进节奏表", "回复率报告"]
+    },
+    {
+      "key": "paid_search",
+      "name": "付费搜索投放",
+      "scope": "在 Google Ads 搭建品牌词与品类词两组广告系列，跑满 4 周并提供逐词花费与转化明细。",
+      "duration_weeks": 4,
+      "unit_price": 2000,
+      "qty_basis": "月",
+      "pain_keywords": ["投放", "Google Ads", "广告", "CPL", "转化", "获客成本"],
+      "deliverables": ["账户结构方案", "两组广告文案（各 3 版）", "4 周投放数据明细", "优化建议"]
+    },
+    {
+      "key": "case_study",
+      "name": "客户案例包装",
+      "scope": "将现有客户合作过程整理为一份可对外发布的英文案例，含背景、方案、量化结果三段结构与客户引言。",
+      "duration_weeks": 2,
+      "unit_price": 1500,
+      "qty_basis": "篇",
+      "pain_keywords": ["案例", "背书", "证明", "客户", "说服力", "决策者"],
+      "deliverables": ["英文案例正文", "数据图表 2 张", "客户引言授权文案"]
+    },
+    {
+      "key": "kol_review",
+      "name": "海外 KOL 与媒体评测",
+      "scope": "筛选 8 位垂直领域创作者与 3 家行业媒体，完成评测约稿与内容分发。",
+      "duration_weeks": 3,
+      "unit_price": 1600,
+      "qty_basis": "期",
+      "pain_keywords": ["KOL", "媒体", "品牌", "认知度", "口碑"],
+      "deliverables": ["创作者与媒体名单（含报价）", "评测 brief", "分发节奏表"]
+    },
+    {
+      "key": "marketing_audit",
+      "name": "出海营销诊断",
+      "scope": "对现有海外营销资产做一次完整体检，输出问题清单与优先级排序，作为后续投入的依据。",
+      "duration_weeks": 1,
+      "unit_price": 600,
+      "qty_basis": "次",
+      "pain_keywords": ["不知道", "诊断", "评估", "不清楚", "市场"],
+      "deliverables": ["资产体检清单", "竞品对标表", "优先级建议"]
+    }
+  ]
+}

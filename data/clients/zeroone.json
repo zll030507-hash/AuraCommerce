@@ -1,0 +1,47 @@
+{
+  "id": "zeroone",
+  "company": "零一智能 ZeroOne",
+  "domain": "zeroone-ai.com",
+  "industry": "AI Agent 工具",
+  "hq": "成都",
+  "one_liner": "面向个人开发者的 AI Agent 编排工具，目前处于公测阶段。",
+  "signals": [
+    {
+      "code": "prelaunch_demo",
+      "dimension": "product_maturity",
+      "label": "产品尚未正式发布",
+      "evidence": "官网仅有 waitlist 表单与 40 秒 demo 视频，无定价页",
+      "mode": "cap",
+      "target": 25
+    },
+    {
+      "code": "no_funding",
+      "dimension": "buying_power",
+      "label": "尚未融资，自筹运营",
+      "evidence": "无融资新闻，团队 3 人，官网无公司地址",
+      "mode": "cap",
+      "target": 20
+    },
+    {
+      "code": "no_overseas_plan",
+      "dimension": "overseas_maturity",
+      "label": "没有出海计划",
+      "evidence": "官网与文档全中文，无任何英文入口或海外招聘",
+      "mode": "cap",
+      "target": 20
+    },
+    {
+      "code": "no_english_site",
+      "dimension": "marketing_gap",
+      "label": "完全没有英文内容",
+      "evidence": "zeroone-ai.com 无 /en，无英文文档",
+      "mode": "floor",
+      "target": 85
+    }
+  ],
+  "pains": [
+    "产品还没发布，谈不上营销预算",
+    "团队只有 3 个人，没有精力做海外"
+  ],
+  "campaign_raw": null
+}
